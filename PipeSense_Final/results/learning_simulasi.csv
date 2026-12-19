@@ -1,0 +1,4 @@
+source,groups,n,model,f1_val
+simulasi,10,60,LightGBM,0.9391705069124423
+simulasi,21,126,LightGBM,0.9090073529411764
+simulasi,32,192,LightGBM,0.9391705069124423

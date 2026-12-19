@@ -1,0 +1,14 @@
+# Katalog sumber PipeSense
+
+| Repositori dan sumber | Lisensi | Jumlah dan durasi | Sampling rate | Sensor | Label dan keputusan |
+|---|---|---|---|---|---|
+| [Zenodo, Dongguan](https://doi.org/10.5281/zenodo.18631450) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | 1.000 klip 1 s, 886 dipakai sebelum cleaning | 8.000 Hz terverifikasi pada seluruh 886 header | Hidrofon dan noise logger, mono | 500 bocor, 386 normal dari fasilitas uji luar ruang. 114 suara lingkungan dikecualikan karena asal sebagian berkas merupakan situs pihak ketiga. |
+| [Mendeley, Texas A&M](https://data.mendeley.com/datasets/tbrnp6vrnj/1) | CC BY 4.0 | 280 pengukuran, 30 s per pengukuran | Hidrofon 8 kHz, periksa laju CSV per instrumen | Hidrofon, akselerometer, tekanan dinamis | Empat jenis bocor dan kontrol normal di testbed PVC bercabang dan loop. Kandidat validasi eksternal. [Artikel data](https://pmc.ncbi.nlm.nih.gov/articles/PMC10147960/) |
+| [Mendeley, Hong Kong](https://data.mendeley.com/datasets/hkn8mxcjyz/1) | CC BY 4.0 | Sekitar 90 lokasi, jumlah klip belum diverifikasi | Belum diverifikasi per berkas | Noise logger, hidrofon, akselerometer MEMS | Bocor dan pascaperbaikan pada jaringan tertanam. Endpoint unduhan massal merespons HTTP 403. |
+| [Kaggle, High-Pressure Gas Pipeline Acoustic Dataset](https://www.kaggle.com/datasets/ziya07/high-pressure-gas-pipeline-acoustic-dataset) | Belum terverifikasi | Belum terverifikasi pada sumber primer | Belum terverifikasi | Akustik pipa gas, jenis transduser belum terverifikasi | Estimasi posisi. Dikeluarkan karena lisensi dan asal gelombang belum dapat dipastikan. |
+| [IEEE DataPort, Natural Gas Pipeline Leakage Data](https://doi.org/10.21227/t7te-q548) | Belum terverifikasi | Belum terverifikasi | Belum terverifikasi dari penerbit | Pipa gas, jenis sensor belum terverifikasi | Kebocoran gas. Akses situs dibatasi robots.txt. Hanya DOI dicatat. |
+| [UCI, Condition Monitoring of Hydraulic Systems](https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems) | CC BY 4.0 | 2.205 siklus 60 s | 1 Hz untuk getaran, laju bervariasi menurut sensor | Tekanan, aliran, suhu, getaran, daya | Kondisi pompa termasuk kebocoran internal. Target berbeda dari kebocoran dinding pipa. |
+
+## Atribusi rekaman yang digunakan
+
+Qi Wang, Zhongyi Mei, Fan Zhan dan Jiongxi Chen (2026), *Acoustic data for the manuscript entitled “Self-supervised acoustic leakage detection for water distribution systems: A real-time diagnosis framework under data scarcity”*. Versi rekaman dan lisensi tercantum di metadata arsip. PipeSense memilih dua arsip lapangan, menghapus duplikat, mengubah laju sampel, memfilter dan menormalisasi sinyal, serta menurunkan fitur dan spektrogram. Kredit dan lisensi berlaku untuk distribusi ulang materi tersebut. [Rekaman asli](https://zenodo.org/records/18631450) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

@@ -1,0 +1,4 @@
+source,groups,n,model,f1_val
+real,2,130,LightGBM,0.8358233628830616
+real,5,175,LightGBM,0.8480589022757697
+real,8,338,LightGBM,0.8656350414341282

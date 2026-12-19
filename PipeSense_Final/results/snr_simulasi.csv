@@ -1,0 +1,7 @@
+source,snr_added_db,accuracy,n
+simulasi,-12,0.5,66
+simulasi,-6,0.5,66
+simulasi,0,0.5,66
+simulasi,6,0.7272727272727273,66
+simulasi,12,0.9848484848484849,66
+simulasi,24,1.0,66

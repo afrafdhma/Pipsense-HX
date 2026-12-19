@@ -1,0 +1,1 @@
+dataset.csv memuat fitur dan label. indeks_real.csv dan indeks_simulasi.csv menghubungkan ID dengan wave_index dalam waves_*.npy (rekaman, kanal, sampel). FS 4000 Hz. Kolom path merujuk pada arsip asli proyek. Nilai kosong untuk kanal atau posisi yang tidak tersedia dijelaskan di DATA_DICTIONARY.md. Flag IQR dipertahankan. Atribusi data nyata ada di SOURCES.md.

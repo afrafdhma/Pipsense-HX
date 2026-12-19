@@ -1,0 +1,34 @@
+{
+  "params": {
+    "LightGBM": {
+      "depth": 4,
+      "rate": 0.08992779061687302
+    },
+    "XGBoost": {
+      "depth": 4,
+      "rate": 0.1001584623837448
+    },
+    "CatBoost": {
+      "depth": 4,
+      "rate": 0.1001584623837448
+    },
+    "MiniRocket": {
+      "features": 336,
+      "C": 0.7019195249144168
+    },
+    "CNN1D": {
+      "width": 12,
+      "lr": 0.0028992785489738286
+    }
+  },
+  "scalers": {
+    "LightGBM": "RobustScaler",
+    "XGBoost": "RobustScaler",
+    "CatBoost": "RobustScaler"
+  },
+  "top": [
+    "LightGBM",
+    "CatBoost"
+  ],
+  "chosen": "MiniRocket"
+}

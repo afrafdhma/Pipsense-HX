@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+execution.log
+PipeSense_Final/runtime/
+PipeSense_HX/runtime/
+*.zip
+data/zenodo/*.rar
+data/zenodo/**/*.wav
+data/simulasi/
